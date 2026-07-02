@@ -13,7 +13,9 @@ Foram implementadas as politicas:
 cd projeto_cache
 
 python cache_simulator.py --input data/traceatualizado.csv --policy fifo --capacity 100
+
 python cache_simulator.py --input data/traceatualizado.csv --policy lru --capacity 500
+
 python cache_simulator.py --input data/traceatualizado.csv --policy lfu --capacity 1000
 
 
