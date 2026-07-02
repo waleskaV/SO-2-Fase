@@ -28,7 +28,10 @@ python cache_simulator.py --input data/traceatualizado.csv --policy lfu --capaci
 
 ## Gerar graficos
 
-python graficos.py
+Para gerar os gráficos do projeto, é necessário instalar a biblioteca **Matplotlib**.
 
+pip install matplotlib
+
+python graficos.py
 
 Os graficos serao salvos na pasta `resultados`.
